@@ -6,3 +6,4 @@ Markdown: [Tutorial](https://www.markdowntutorial.com/)
 
 * [Italics and Bold](https://github.com/JonGelt/StudieTeknik/wiki/Italics-and-Bolds)
 * [Headers](https://github.com/JonGelt/StudieTeknik/wiki/Headers)
+* [Links](https://github.com/JonGelt/StudieTeknik/wiki/Links)
