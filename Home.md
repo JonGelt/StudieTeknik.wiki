@@ -10,5 +10,5 @@ Markdown: [Tutorial](https://www.markdowntutorial.com/)
 * [Images](https://github.com/JonGelt/StudieTeknik/wiki/Images)
 * [Blockquotes](https://github.com/JonGelt/StudieTeknik/wiki/Blockquotes)
 * [Lists](https://github.com/JonGelt/StudieTeknik/wiki/Lists)
-* [Paragraphs](
+* [Paragraphs](https://github.com/JonGelt/StudieTeknik/wiki/Paragraphs)
 
