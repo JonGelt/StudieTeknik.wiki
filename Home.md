@@ -4,4 +4,4 @@
 
 Markdown: [Tutorial](https://www.markdowntutorial.com/)
 
-* [Italics and Bold]
+* [Italics and Bold](https://github.com/JonGelt/StudieTeknik/wiki/Italics-and-Bolds)
