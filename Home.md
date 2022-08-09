@@ -13,3 +13,6 @@ Markdown: [Tutorial](https://www.markdowntutorial.com/)
 * [Paragraphs](https://github.com/JonGelt/StudieTeknik/wiki/Paragraphs)
 * [Conclusion](https://www.markdowntutorial.com/conclusion/)
 
+### 10 Steps To Earning Awesome Grades
+* [Noter](https://github.com/JonGelt/StudieTeknik/wiki/Notater-til-10-steps-to-earning-awesome-grades-(Kapitel-3-og-4))
+
