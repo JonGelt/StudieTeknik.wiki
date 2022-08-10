@@ -18,4 +18,10 @@ Markdown: [Tutorial](https://www.markdowntutorial.com/)
 * [Powerpoint (Kapitel 3 og 4)](https://github.com/JonGelt/StudieTeknik/wiki/10-steps-to-earning-awesome-grades-(Kapitel-3-og-4)-Powerpoint)
 
 ### Softwareudviklings modeler
-* [Besvarelse på opgave]()
+1. Siden at der kun bliver udviklet software til intern brug i firmaet af en individuel udvikler, tillader det bruget af vandfaldsmodellen eftersom der ikke er nogen krav fra kunder som ville kræve at man skulle kunne være mere fleksibel i udviklingen.  
+
+2. I tilfældet af et stor gaming firma, ville jeg foreslå agile, eftersom det er en stor gruppe af udvikleres som arbejder individuelt eller i små grupper, på mange små opgaver på mange forskellige områder.
+
+3. I det her tilfælde har man en gruppe mennesker man udvikler for, kunder kan man sige, borset fra at de ikke har nogen rigtigt input, jeg ville sige at man kunne integrere agile i vandfaldsmodellen uden at være 100% sikker på hvordan, måske kunne man bruge input fra kunderne?
+
+
