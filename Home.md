@@ -22,6 +22,6 @@ Markdown: [Tutorial](https://www.markdowntutorial.com/)
 
 2. I tilfældet af et stor gaming firma, ville jeg foreslå agile, eftersom det er en stor gruppe af udvikleres som arbejder individuelt eller i små grupper, på mange små opgaver på mange forskellige områder.
 
-3. I det her tilfælde har man en gruppe mennesker man udvikler for, kunder kan man sige, borset fra at de ikke har nogen rigtigt input, jeg ville sige at man kunne integrere agile i vandfaldsmodellen uden at være 100% sikker på hvordan, måske kunne man bruge input fra kunderne?
+3. I det her tilfælde har man en gruppe mennesker man udvikler for, kunder kan man sige, bortset fra at de ikke har nogen rigtigt input, jeg ville sige at man kunne integrere agile i vandfaldsmodellen uden at være 100% sikker på hvordan, måske kunne man bruge input fra kunderne?
 
 
