@@ -17,3 +17,5 @@ Markdown: [Tutorial](https://www.markdowntutorial.com/)
 * [Noter](https://github.com/JonGelt/StudieTeknik/wiki/Notater-til-10-steps-to-earning-awesome-grades-(Kapitel-3-og-4))
 * [Powerpoint (Kapitel 3 og 4)](https://github.com/JonGelt/StudieTeknik/wiki/10-steps-to-earning-awesome-grades-(Kapitel-3-og-4)-Powerpoint)
 
+### Softwareudviklings modeler
+
