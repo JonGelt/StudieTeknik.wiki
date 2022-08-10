@@ -24,7 +24,7 @@ Markdown: [Tutorial](https://www.markdowntutorial.com/)
 
 3. I det her tilfælde har man en gruppe mennesker man udvikler for, kunder kan man sige, bortset fra at de ikke har nogen rigtigt input, jeg ville sige at man kunne integrere agile i vandfaldsmodellen uden at være 100% sikker på hvordan, måske kunne man bruge input fra kunderne?
 
-### Studieteknik Burndownchart
+### Burndownchart
 * [Burndownchart](https://github.com/users/JonGelt/projects/1/views/1)
 
 
