@@ -27,8 +27,8 @@ Markdown: [Tutorial](https://www.markdowntutorial.com/)
 ### Burndownchart
 * [Burndownchart](https://github.com/users/JonGelt/projects/1/views/1)
 
-### Usecase intro/Wireframe intro/Mockup intro
+### Design
 * [Søgningsapp Usecase](https://github.com/JonGelt/StudieTeknik/wiki/Usecase-intro)
 * [Søgningsapp Wireframe](https://github.com/JonGelt/StudieTeknik/wiki/Wireframe-for-s%C3%B8geapp)
-* [Søgningsapp Mockup]()
+* [Søgningsapp Mockup](https://github.com/JonGelt/StudieTeknik/wiki/S%C3%B8geapp-Mockup)
 
