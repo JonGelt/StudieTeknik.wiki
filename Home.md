@@ -30,4 +30,5 @@ Markdown: [Tutorial](https://www.markdowntutorial.com/)
 ### Usecase intro/Wireframe intro/Mockup intro
 * [Søgningsapp Usecase](https://github.com/JonGelt/StudieTeknik/wiki/Usecase-intro)
 * [Søgningsapp Wireframe](https://github.com/JonGelt/StudieTeknik/wiki/Wireframe-for-s%C3%B8geapp)
+* [Søgningsapp Mockup]()
 
