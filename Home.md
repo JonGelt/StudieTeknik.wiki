@@ -31,5 +31,5 @@ Markdown: [Tutorial](https://www.markdowntutorial.com/)
 * [Søgningsapp Usecase](https://github.com/JonGelt/StudieTeknik/wiki/Usecase-intro)
 * [Søgningsapp Wireframe](https://github.com/JonGelt/StudieTeknik/wiki/Wireframe-for-s%C3%B8geapp)
 * [Søgningsapp Mockup](https://github.com/JonGelt/StudieTeknik/wiki/S%C3%B8geapp-Mockup)
-* [Søgningsapp Usecase skabelon]()
+* [Søgningsapp Usecase skabelon](https://github.com/JonGelt/StudieTeknik/wiki/Usecase-skabelon)
 
