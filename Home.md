@@ -28,5 +28,6 @@ Markdown: [Tutorial](https://www.markdowntutorial.com/)
 * [Burndownchart](https://github.com/users/JonGelt/projects/1/views/1)
 
 ### Usecase intro
+* [Søgningsapp Usecase](https://github.com/JonGelt/StudieTeknik/wiki/Usecase-intro)
 
 
